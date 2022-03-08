@@ -361,7 +361,7 @@ colors: *tomorrow
 </details>
 
 <details>
-<summary>gruvbox-dark</summary>
+<summary>gruvbox-light</summary>
 <p>
 
 ```yml
