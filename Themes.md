@@ -3,6 +3,26 @@
 [Alacritty color-schemes](https://github.com/alacritty/alacritty/wiki/Color-schemes)
 desribes how to use multiple schemes.
 
+```yml
+schemes:
+  solarized_light: &light
+    primary:
+      #...
+    normal:
+      #...
+    bright:
+      #...
+  solarized_dark: &dark
+    primary:
+      #...
+    normal:
+      #...
+    bright:
+      #...
+
+colors: *light
+```
+
 <details>
 <summary>iterm</summary>
 <p>
