@@ -296,9 +296,6 @@ schemes:
     primary:
       background: "0x1d1f21"
       foreground: "0xc5c8c6"
-    cursor:
-      text: "0x1d1f21"
-      cursor: "0xc5c8c6"
     normal:
       black: "0x1d1f21"
       red: "0xcc6666"
@@ -309,7 +306,7 @@ schemes:
       cyan: "0x8abeb7"
       white: "0xc5c8c6"
     bright:
-      black: "0x969896"
+      black: "0x717474"
       red: "0xcc6666"
       green: "0xb5bd68"
       yellow: "0xf0c674"
@@ -318,8 +315,8 @@ schemes:
       cyan: "0x8abeb7"
       white: "0xffffff"
     indexed_colors:
-      - { index: 208, color: "0xde935f" }
-      - { index: 247, color: "0x282a2e" }
+      - {index: 208, color: "0xde935f"}
+      - {index: 247, color: "0x282b2d"}
 colors: *tomorrow-dark
 ```
 
@@ -336,9 +333,6 @@ schemes:
     primary:
       background: "0xffffff"
       foreground: "0x4d4d4c"
-    cursor:
-      text: "0xffffff"
-      cursor: "0x4d4d4c"
     normal:
       black: "0xffffff"
       red: "0xc82829"
@@ -349,7 +343,7 @@ schemes:
       cyan: "0x3e999f"
       white: "0x4d4d4c"
     bright:
-      black: "0x8e908c"
+      black: "0xa6a6a6"
       red: "0xc82829"
       green: "0x718c00"
       yellow: "0xeab700"
@@ -358,8 +352,8 @@ schemes:
       cyan: "0x3e999f"
       white: "0x1d1f21"
     indexed_colors:
-      - { index: 208, color: "0xf5871f" }
-      - { index: 247, color: "0xf2f2f2" }
+      - {index: 208, color: "0xd96f15"}
+      - {index: 247, color: "0xf2f2f2"}
 colors: *tomorrow
 ```
 
@@ -372,13 +366,47 @@ colors: *tomorrow
 
 ```yml
 schemes:
-  gruvbox-dark: &gruvbox-dark
+  gruvbox-light: &gruvbox-light
+    primary:
+      background: '0xfbf1c7'
+      foreground: '0x504945'
+    normal:
+      black: '0xfbf1c7'
+      red: '0x9d0006'
+      green: '0x79740e'
+      yellow: '0xb57614'
+      blue: '0x076678'
+      magenta: '0x8f3f71'
+      cyan: '0x427b58'
+      white: '0x504945'
+    bright:
+      black: '0xa69d86'
+      red: '0x9d0006'
+      green: '0x79740e'
+      yellow: '0xb57614'
+      blue: '0x076678'
+      magenta: '0x8f3f71'
+      cyan: '0x427b58'
+      white: '0x282828'
+    indexed_colors:
+      - {index: 208, color: '0xaf3a03'}
+      - {index: 247, color: '0xede3bb'}
+colors: *gruvbox-light
+```
+
+</p>
+</details>
+
+<details>
+<summary>gruvbox-dark</summary>
+<p>
+
+```yml
+schemes:
+   gruvbox-dark: &gruvbox-dark
     primary:
       background: "0x282828"
       foreground: "0xd5c4a1"
-    cursor:
-      text: "0x282828"
-      cursor: "0xd5c4a1"
     normal:
       black: "0x282828"
       red: "0xfb4934"
@@ -389,7 +417,7 @@ schemes:
       cyan: "0x8ec07c"
       white: "0xd5c4a1"
     bright:
-      black: "0x665c54"
+      black: "0x7f7664"
       red: "0xfb4934"
       green: "0xb8bb26"
       yellow: "0xfabd2f"
@@ -398,8 +426,8 @@ schemes:
       cyan: "0x8ec07c"
       white: "0xfbf1c7"
     indexed_colors:
-      - { index: 208, color: "0xfe8019" }
-      - { index: 247, color: "0x3c3836" }
+      - {index: 208, color: "0xfe8019"}
+      - {index: 247, color: "0x353535"}
 colors: *gruvbox-dark
 ```
 
@@ -416,9 +444,6 @@ schemes:
     primary:
       background: "0x2e3440"
       foreground: "0xe5e9f0"
-    cursor:
-      text: "0x2e3440"
-      cursor: "0xe5e9f0"
     normal:
       black: "0x2e3440"
       red: "0xbf616a"
@@ -429,17 +454,17 @@ schemes:
       cyan: "0x88c0d0"
       white: "0xe5e9f0"
     bright:
-      black: "0x4c566a"
+      black: "0x8a8e98"
       red: "0xbf616a"
       green: "0xa3be8c"
       yellow: "0xebcb8b"
       blue: "0x81a1c1"
       magenta: "0xb48ead"
       cyan: "0x88c0d0"
-      white: "0x8fbcbb"
+      white: "0xeff4fc"
     indexed_colors:
-      - { index: 208, color: "0xd08770" }
-      - { index: 247, color: "0x3b4252" }
+      - {index: 208, color: "0xd08770"}
+      - {index: 247, color: "0x3b4252"}
 colors: *nord
 ```
 
@@ -456,9 +481,6 @@ schemes:
     primary:
       background: "0x282c34"
       foreground: "0xabb2bf"
-    cursor:
-      text: "0x282c34"
-      cursor: "0xabb2bf"
     normal:
       black: "0x282c34"
       red: "0xe06c75"
@@ -469,7 +491,7 @@ schemes:
       cyan: "0x56b6c2"
       white: "0xabb2bf"
     bright:
-      black: "0x545862"
+      black: "0x6a6f79"
       red: "0xe06c75"
       green: "0x98c379"
       yellow: "0xe5c07b"
@@ -478,8 +500,8 @@ schemes:
       cyan: "0x56b6c2"
       white: "0xc8ccd4"
     indexed_colors:
-      - { index: 208, color: "0xd19a66" }
-      - { index: 247, color: "0x353b45" }
+      - {index: 208, color: "0xe39678"}
+      - {index: 247, color: "0x31353f"}
 colors: *one-dark
 ```
 
@@ -492,13 +514,10 @@ colors: *one-dark
 
 ```yml
 schemes:
-  one-light: &one-light
+   one-light: &one-light
     primary:
       background: "0xfafafa"
       foreground: "0x383a42"
-    cursor:
-      text: "0xfafafa"
-      cursor: "0x383a42"
     normal:
       black: "0xfafafa"
       red: "0xca1243"
@@ -509,7 +528,7 @@ schemes:
       cyan: "0x0184bc"
       white: "0x383a42"
     bright:
-      black: "0xa0a1a7"
+      black: "0x999a9e"
       red: "0xca1243"
       green: "0x50a14f"
       yellow: "0xc18401"
@@ -518,10 +537,73 @@ schemes:
       cyan: "0x0184bc"
       white: "0x090a0b"
     indexed_colors:
-      - { index: 208, color: "0xd75f00" }
-      - { index: 247, color: "0xf0f0f1" }
+      - {index: 208, color: "0xc64b22"}
+      - {index: 247, color: "0xededed"}
 colors: *one-light
 ```
+</p>
+</details>
 
+<details>
+<summary>solarized-dark</summary>
+<p>
+schemes:
+    primary:
+      background: '0x002b36'
+      foreground: '0x93a1a1'
+    normal:
+      black: '0x002b36'
+      red: '0xdc322f'
+      green: '0x859900'
+      yellow: '0xb58900'
+      blue: '0x268bd2'
+      magenta: '0x6c71c4'
+      cyan: '0x2aa198'
+      white: '0x93a1a1'
+    bright:
+      black: '0x4a666c'
+      red: '0xdc322f'
+      green: '0x859900'
+      yellow: '0xb58900'
+      blue: '0x268bd2'
+      magenta: '0x6c71c4'
+      cyan: '0x2aa198'
+      white: '0xfdf6e3'
+    indexed_colors:
+      - {index: 208, color: '0xc95e18'}
+      - {index: 247, color: '0x003542'}
+colors: *solarized-dark
+</p>
+</details>
+<details>
+<summary>tango</summary>
+<p>
+schemes:
+   tango: &tango
+    primary:
+      background: '0x2e3436'
+      foreground: '0xd3d7cf'
+    normal:
+      black: '0x2e3436'
+      red: '0xcc0000'
+      green: '0x4e9a06'
+      yellow: '0xc4a000'
+      blue: '0x3465a4'
+      magenta: '0x75507b'
+      cyan: '0x06989a'
+      white: '0xd3d7cf'
+    bright:
+      black: '0x818682'
+      red: '0xcc0000'
+      green: '0x4e9a06'
+      yellow: '0xc4a000'
+      blue: '0x3465a4'
+      magenta: '0x75507b'
+      cyan: '0x06989a'
+      white: '0xeeeeec'
+    indexed_colors:
+      - {index: 208, color: '0xc85000'}
+      - {index: 247, color: '0x383f42'}
+colors: *tango
 </p>
 </details>
