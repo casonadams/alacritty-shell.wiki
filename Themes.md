@@ -23,6 +23,8 @@ schemes:
 colors: *light
 ```
 
+## themes
+
 <details>
 <summary>iterm</summary>
 <p>
