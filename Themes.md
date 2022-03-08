@@ -541,12 +541,14 @@ schemes:
       - {index: 247, color: "0xededed"}
 colors: *one-light
 ```
+
 </p>
 </details>
 
 <details>
 <summary>solarized-dark</summary>
 <p>
+
 ```yml
 schemes:
     primary:
@@ -575,11 +577,14 @@ schemes:
       - {index: 247, color: '0x003542'}
 colors: *solarized-dark
 ```
+
 </p>
 </details>
+
 <details>
 <summary>tango</summary>
 <p>
+
 ```yml
 schemes:
    tango: &tango
@@ -609,5 +614,6 @@ schemes:
       - {index: 247, color: '0x383f42'}
 colors: *tango
 ```
+
 </p>
 </details>
