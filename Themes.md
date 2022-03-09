@@ -128,7 +128,6 @@ schemes:
     indexed_colors:
       - { index: 208, color: "0xFF9E64" }
       - { index: 247, color: "0x282d42" }
-colors: *tokyo-night-storm
 ```
 
 </p>
@@ -165,7 +164,6 @@ schemes:
     indexed_colors:
       - { index: 208, color: "0xFF9E64" }
       - { index: 247, color: "0x232433" }
-colors: *tokyo-night
 ```
 
 </p>
@@ -202,7 +200,6 @@ schemes:
     indexed_colors:
       - { index: 208, color: "0xDF6526" }
       - { index: 247, color: "0x2b2b2b" }
-colors: *code-dark
 ```
 
 </p>
@@ -242,7 +239,6 @@ schemes:
     indexed_colors:
       - { index: 208, color: "0xf99157" }
       - { index: 247, color: "0x343d46" }
-colors: *ocean-next
 ```
 
 </p>
@@ -282,7 +278,6 @@ schemes:
     indexed_colors:
       - { index: 208, color: "0xd08770" }
       - { index: 247, color: "0x343d46" }
-colors: *ocean
 ```
 
 </p>
@@ -319,7 +314,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: "0xde935f"}
       - {index: 247, color: "0x282b2d"}
-colors: *tomorrow-dark
 ```
 
 </p>
@@ -356,7 +350,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: "0xd96f15"}
       - {index: 247, color: "0xf2f2f2"}
-colors: *tomorrow
 ```
 
 </p>
@@ -393,7 +386,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: '0xaf3a03'}
       - {index: 247, color: '0xede3bb'}
-colors: *gruvbox-light
 ```
 
 </p>
@@ -430,7 +422,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: "0xfe8019"}
       - {index: 247, color: "0x353535"}
-colors: *gruvbox-dark
 ```
 
 </p>
@@ -467,7 +458,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: "0xd08770"}
       - {index: 247, color: "0x3b4252"}
-colors: *nord
 ```
 
 </p>
@@ -504,7 +494,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: "0xe39678"}
       - {index: 247, color: "0x31353f"}
-colors: *one-dark
 ```
 
 </p>
@@ -541,7 +530,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: "0xc64b22"}
       - {index: 247, color: "0xededed"}
-colors: *one-light
 ```
 
 </p>
@@ -577,7 +565,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: '0xc95e18'}
       - {index: 247, color: '0x003542'}
-colors: *solarized-dark
 ```
 
 </p>
@@ -614,7 +601,6 @@ schemes:
     indexed_colors:
       - {index: 208, color: '0xc85000'}
       - {index: 247, color: '0x383f42'}
-colors: *tango
 ```
 
 </p>
