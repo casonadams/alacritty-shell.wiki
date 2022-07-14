@@ -55,7 +55,6 @@ schemes:
       white: "0xffffff"
     indexed_colors:
       - {index: 208, color: "0xf18437"}
-      - {index: 247, color: "0x161b2d"}
 ```
 
 </p>
@@ -91,7 +90,6 @@ schemes:
       white: "0xfffdf1"
     indexed_colors:
       - {index: 208, color: "0xe58c4f"}
-      - {index: 247, color: "0x13415e"}
 ```
 
 </p>
@@ -127,7 +125,6 @@ schemes:
       white: "0xacb0d0"
     indexed_colors:
       - { index: 208, color: "0xFF9E64" }
-      - { index: 247, color: "0x282d42" }
 ```
 
 </p>
@@ -163,7 +160,6 @@ schemes:
       white: "0xacb0d0"
     indexed_colors:
       - { index: 208, color: "0xFF9E64" }
-      - { index: 247, color: "0x232433" }
 ```
 
 </p>
@@ -199,7 +195,6 @@ schemes:
       white: "#e0e0e0"
     indexed_colors:
       - { index: 208, color: "0xDF6526" }
-      - { index: 247, color: "0x2b2b2b" }
 ```
 
 </p>
@@ -238,7 +233,6 @@ schemes:
       white: "0xd8dee9"
     indexed_colors:
       - { index: 208, color: "0xf99157" }
-      - { index: 247, color: "0x343d46" }
 ```
 
 </p>
@@ -277,7 +271,6 @@ schemes:
       white: "0xeff1f5"
     indexed_colors:
       - { index: 208, color: "0xd08770" }
-      - { index: 247, color: "0x343d46" }
 ```
 
 </p>
@@ -313,7 +306,6 @@ schemes:
       white: "0xffffff"
     indexed_colors:
       - {index: 208, color: "0xde935f"}
-      - {index: 247, color: "0x282b2d"}
 ```
 
 </p>
@@ -349,7 +341,6 @@ schemes:
       white: "0x1d1f21"
     indexed_colors:
       - {index: 208, color: "0xd96f15"}
-      - {index: 247, color: "0xf2f2f2"}
 ```
 
 </p>
@@ -385,7 +376,6 @@ schemes:
       white: '0x282828'
     indexed_colors:
       - {index: 208, color: '0xaf3a03'}
-      - {index: 247, color: '0xede3bb'}
 ```
 
 </p>
@@ -421,7 +411,6 @@ schemes:
       white: "0xfbf1c7"
     indexed_colors:
       - {index: 208, color: "0xfe8019"}
-      - {index: 247, color: "0x353535"}
 ```
 
 </p>
@@ -457,7 +446,6 @@ schemes:
       white: "0xeff4fc"
     indexed_colors:
       - {index: 208, color: "0xd08770"}
-      - {index: 247, color: "0x3b4252"}
 ```
 
 </p>
@@ -493,7 +481,6 @@ schemes:
       white: "0xc8ccd4"
     indexed_colors:
       - {index: 208, color: "0xe39678"}
-      - {index: 247, color: "0x31353f"}
 ```
 
 </p>
@@ -529,7 +516,6 @@ schemes:
       white: "0x090a0b"
     indexed_colors:
       - {index: 208, color: "0xc64b22"}
-      - {index: 247, color: "0xededed"}
 ```
 
 </p>
@@ -564,7 +550,6 @@ schemes:
       white: '0xfdf6e3'
     indexed_colors:
       - {index: 208, color: '0xc95e18'}
-      - {index: 247, color: '0x003542'}
 ```
 
 </p>
@@ -600,7 +585,6 @@ schemes:
       white: '0xeeeeec'
     indexed_colors:
       - {index: 208, color: '0xc85000'}
-      - {index: 247, color: '0x383f42'}
 ```
 
 </p>
