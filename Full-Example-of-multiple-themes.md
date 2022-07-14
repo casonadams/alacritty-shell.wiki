@@ -1,3 +1,6 @@
+This can be copied as is and pasted at the end of the `alacritty.yml` file.
+Reload zsh and all the themes defined here should be made available.
+
 ```yml
 schemes:
   apprentice: &apprentice
